@@ -109,6 +109,7 @@ src/
 ## 📖 Documentation
 
 - Full customization, rebranding, and deployment guide: [docs/DOCUMENTATION.md](./docs/DOCUMENTATION.md)
+- Versioning, Changelog & Release SOP: [docs/RELEASE_WORKFLOW.md](./docs/RELEASE_WORKFLOW.md)
 - Release history: [CHANGELOG.md](./CHANGELOG.md)
 
 ---
