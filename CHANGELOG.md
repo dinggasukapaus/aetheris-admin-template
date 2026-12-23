@@ -2,6 +2,13 @@
 
 All notable changes to **Aetheris Admin Template** will be documented in this file.
 
+## [1.1.1](https://github.com/dinggasukapaus/aetheris-admin-template/compare/v1.1.0...v1.1.1) (2026-12-23)
+
+### Bug Fixes
+
+* **sidebar:** center toggle button and icons when collapsed ([908a9ec](https://github.com/dinggasukapaus/aetheris-admin-template/commit/908a9eca9265e5dd04d66ae24dee85f36fbe68d1))
+* **sidebar:** merge collapsed layout fix ([c28070e](https://github.com/dinggasukapaus/aetheris-admin-template/commit/c28070e27137c31b1c1164ec2a563dd0c7f087ca))
+
 ## 1.1.0 (2026-12-23)
 
 ### Features
