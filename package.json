@@ -1,6 +1,6 @@
 {
   "name": "aetheris-admin-template",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Awwwards-inspired Minimalist Bento Admin Dashboard Template built with Next.js App Router, TypeScript, Tailwind CSS, and shadcn/ui.",
   "scripts": {

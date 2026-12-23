@@ -1,5 +1,15 @@
 # Changelog
 
+All notable changes to **Aetheris Admin Template** will be documented in this file.
+
+## 1.1.0 (2026-12-23)
+
+### Features
+
+* initial release of Aetheris Minimalist Bento Admin Template ([e4daa94](https://github.com/dinggasukapaus/aetheris-admin-template/commit/e4daa943166d11aaa4c82a333186c04b1fb5ccd9))
+* **ui:** add Progress component and UI Kit showcase ([8cd3834](https://github.com/dinggasukapaus/aetheris-admin-template/commit/8cd38349ff32233b5610a9f3ed245ba6a489ea85))
+* **ui:** merge Progress component ([9152b3f](https://github.com/dinggasukapaus/aetheris-admin-template/commit/9152b3fb3aa469c96f2e44402b4ccc2fd02b1f78))
+
 ## [1.0.0] - 2026-12-23
 ### Added
 - Initial commercial release of **Aetheris Minimalist Bento Admin Template**.
