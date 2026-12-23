@@ -60,16 +60,21 @@ export function AppSidebar({
       )}
     >
       {/* Brand Header */}
-      <div className="flex h-14 items-center justify-between border-b border-[var(--border-hairline)] px-3.5">
-        <Link
-          href="/"
-          onClick={onNavigate}
-          className="flex items-center gap-2.5 overflow-hidden"
-        >
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[var(--accent-primary)] text-white shadow-sm">
-            <Sparkles className="h-4 w-4" />
-          </div>
-          {!collapsed && (
+      <div
+        className={cn(
+          "flex h-14 items-center border-b border-[var(--border-hairline)]",
+          collapsed ? "justify-center px-2" : "justify-between px-3.5"
+        )}
+      >
+        {!collapsed && (
+          <Link
+            href="/"
+            onClick={onNavigate}
+            className="flex items-center gap-2.5 overflow-hidden"
+          >
+            <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[var(--accent-primary)] text-white shadow-sm">
+              <Sparkles className="h-4 w-4" />
+            </div>
             <div className="min-w-0">
               <div className="flex items-center gap-1.5">
                 <span className="truncate text-sm font-semibold tracking-tight text-[var(--text-primary)]">
@@ -83,17 +88,21 @@ export function AppSidebar({
                 {siteConfig.workspace.name}
               </p>
             </div>
-          )}
-        </Link>
+          </Link>
+        )}
 
         <button
           type="button"
           onClick={onToggleCollapse}
-          aria-label="Toggle sidebar"
-          className="hidden h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[var(--border-hairline)] text-[var(--text-muted)] transition-colors hover:bg-[var(--bg-surface-elevated)] hover:text-[var(--text-primary)] lg:inline-flex cursor-pointer"
+          aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
+          title={collapsed ? "Expand sidebar" : "Collapse sidebar"}
+          className={cn(
+            "hidden shrink-0 items-center justify-center rounded-md border border-[var(--border-hairline)] text-[var(--text-muted)] transition-colors hover:bg-[var(--bg-surface-elevated)] hover:text-[var(--text-primary)] lg:inline-flex cursor-pointer",
+            collapsed ? "h-8 w-8" : "h-7 w-7"
+          )}
         >
           {collapsed ? (
-            <ChevronsRight className="h-3.5 w-3.5 rtl:rotate-180" />
+            <ChevronsRight className="h-4 w-4 rtl:rotate-180" />
           ) : (
             <ChevronsLeft className="h-3.5 w-3.5 rtl:rotate-180" />
           )}
@@ -128,7 +137,8 @@ export function AppSidebar({
                         : undefined
                     }
                     className={cn(
-                      "group flex items-center justify-between rounded-lg px-2.5 py-2 text-xs font-medium transition-all",
+                      "group flex items-center rounded-lg py-2 text-xs font-medium transition-all",
+                      collapsed ? "justify-center px-0" : "justify-between px-2.5",
                       active
                         ? "bg-[var(--bg-surface-elevated)] text-[var(--text-primary)] shadow-2xs border border-[var(--border-hairline)]"
                         : "text-[var(--text-secondary)] border border-transparent hover:bg-[var(--bg-surface-elevated)]/60 hover:text-[var(--text-primary)]"
@@ -171,7 +181,10 @@ export function AppSidebar({
         <Link
           href="/settings"
           onClick={onNavigate}
-          className="flex items-center gap-2.5 rounded-lg p-1.5 transition-colors hover:bg-[var(--bg-surface-elevated)]"
+          className={cn(
+            "flex items-center rounded-lg p-1.5 transition-colors hover:bg-[var(--bg-surface-elevated)]",
+            collapsed ? "justify-center" : "gap-2.5"
+          )}
         >
           <Avatar className="h-8 w-8 shrink-0">
             <AvatarFallback>{siteConfig.user.initials}</AvatarFallback>
